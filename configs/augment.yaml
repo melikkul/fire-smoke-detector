@@ -1,0 +1,30 @@
+# Augmentation pipeline configuration — fill in the first dataset/training PR.
+# Applied via --augment-config flag; training script loads this separately.
+
+mosaic:
+  enabled: # TBD
+  prob:     # TBD
+
+mixup:
+  enabled: # TBD
+  prob:     # TBD
+
+hsv_jitter:
+  # V channel especially important — fire brightness variation (Section 7.1)
+  h_gain: # TBD
+  s_gain: # TBD
+  v_gain: # TBD
+
+fog_synthesis:
+  # Albumentations RandomFog — separates smoke from fog/mist false positives
+  enabled: # TBD
+  prob:     # TBD
+
+night_simulation:
+  # Gamma correction + Gaussian noise — weakest detection condition (Section 7.3)
+  gamma_correction:
+    enabled: # TBD
+    limit:   # TBD
+  gaussian_noise:
+    enabled: # TBD
+    var:     # TBD

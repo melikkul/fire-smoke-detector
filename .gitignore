@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# ML artifacts — never commit model weights (use W&B Artifacts or HuggingFace Hub)
+*.pt
+*.onnx
+*.engine
+*.pth
+runs/
+**/dataset.cache
+**/*.cache
+
+# Weights & Biases
+wandb/
+.wandb/
+
+# Datasets — only data/README.md is tracked (Section 2 rule)
+data/*
+!data/README.md
+
+# Experiment artifacts
+experiments/
+
+# IDE
+.vscode/
+.idea/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.local
+
+# AI/agent tooling — local development aids only
+# Claude Code
+CLAUDE.md
+.claude/
+.claude.json
+.claudeignore
+
+# Cursor
+.cursorrules
+.cursor/
+.specstory/
+
+# Windsurf
+.windsurfrules
+.windsurf/
+
+# Aider
+.aider*
+
+# Continue
+.continue/
+
+# GitHub Copilot (project-level instructions)
+.github/copilot-instructions.md
+.github/instructions/
+
+# Generic AI agent state
+.agent/
+.ai/
+
+# Presentation & report files (generated, not part of the codebase)
+sunum.html
+proje_raporu.html
+proje_raporu.md
+proje_raporu_en.md
+proje_raporu.pdf
+video_script.md
+generate_pdf.py
+
+# Leftover scratch files
+dgko.html

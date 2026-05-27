@@ -1,0 +1,14 @@
+# Inference pipeline configuration — fill in the first inference/API PR.
+
+model:
+  path:   # TBD — path to .pt or .onnx checkpoint
+  device: # TBD — "cpu" or "cuda"
+
+detection:
+  conf_threshold: # TBD — tune via PR curve (Section 7.3: recall >= 0.90 target)
+  iou_threshold:  # TBD
+  imgsz:          # TBD — must match training imgsz
+
+classes:
+  - fire
+  - smoke

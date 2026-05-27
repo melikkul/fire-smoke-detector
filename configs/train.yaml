@@ -1,0 +1,24 @@
+# YOLO training configuration — fill values in the first training PR.
+# Pass alongside --augment-config configs/augment.yaml; do not cross-reference here.
+
+model:
+  name:       # TBD — yolov8m default (Section 7.2)
+  pretrained: # TBD — true (COCO backbone fine-tune, not scratch)
+
+data:
+  train_path:  # TBD
+  val_path:    # TBD
+  test_path:   # TBD
+  num_classes: # TBD — D-Fire 4-class → 2-class mapping decision pending
+
+training:
+  epochs:     # TBD
+  batch_size: # TBD
+  imgsz:      # TBD — 640 baseline; 1280 for small-object ablation
+  optimizer:  # TBD
+  lr0:        # TBD
+  seed: 42    # Section 7.1: reproducibility
+
+logging:
+  wandb_project: fire-smoke
+  run_name:  # TBD — convention: yolov8m_dfire_aug-v1_lr1e3_<timestamp>
